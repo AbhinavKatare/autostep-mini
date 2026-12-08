@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js / Build outputs
+.next/
+.next-e2e/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.ruff_cache/
+services/ml/.cache/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# SQLite databases & journals
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/.llm-cache/
+data/demo-cache/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs & OS
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Playwright & E2E temporary outputs
+apps/web/.tmp-e2e/
+apps/web/test-results/
+apps/web/playwright-report/

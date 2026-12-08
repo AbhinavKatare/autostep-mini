@@ -1,0 +1,9 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+  - "services/*"
+  - "data/scripts"
+
+allowBuilds:
+  esbuild: true
+  better-sqlite3: true

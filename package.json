@@ -1,0 +1,39 @@
+{
+  "name": "autostep-mini",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Autostep Mini monorepo (web, api, mcp, ml)",
+  "scripts": {
+    "dev": "concurrently -k -n web,api,ml -c cyan,green,magenta \"pnpm --filter @autostep-mini/web dev\" \"pnpm --filter @autostep-mini/api dev\" \"pnpm --filter @autostep-mini/ml dev\"",
+    "dev:mcp": "pnpm --filter @autostep-mini/mcp dev",
+    "setup": "node scripts/setup.mjs",
+    "seed": "node scripts/seed.mjs",
+    "demo": "node scripts/demo.mjs",
+    "demo:check": "node scripts/demo-check.mjs",
+    "demo:reset": "node scripts/demo-reset.mjs",
+    "tunnel": "node scripts/tunnel.mjs",
+    "webhook:test": "node scripts/test-github-webhook.mjs",
+    "data:generate": "pnpm --filter @autostep-mini/data-scripts generate",
+    "ml:cluster": "pnpm --filter @autostep-mini/ml cluster:activity",
+    "db:generate": "pnpm --filter @autostep-mini/api db:generate",
+    "db:migrate": "pnpm --filter @autostep-mini/api db:migrate",
+    "db:reset": "pnpm --filter @autostep-mini/api db:reset",
+    "build": "pnpm -r --filter \"./packages/*\" --filter \"./apps/*\" build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "eslint .",
+    "test": "pnpm -r test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.21.0",
+    "@types/node": "^22.13.5",
+    "concurrently": "^9.1.2",
+    "eslint": "^9.21.0",
+    "eslint-config-prettier": "^10.0.2",
+    "globals": "^16.0.0",
+    "prettier": "^3.5.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.25.0"
+  }
+}

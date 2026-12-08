@@ -1,0 +1,22 @@
+[
+  {
+    "id": "evt_sample_001",
+    "source": "sample",
+    "type": "workflow.step_observed",
+    "createdAt": "2026-01-01T00:00:00.000Z",
+    "payload": {
+      "actor": "demo-user",
+      "action": "opened_dashboard"
+    }
+  },
+  {
+    "id": "evt_sample_002",
+    "source": "sample",
+    "type": "workflow.step_observed",
+    "createdAt": "2026-01-01T00:00:05.000Z",
+    "payload": {
+      "actor": "demo-user",
+      "action": "exported_report"
+    }
+  }
+]

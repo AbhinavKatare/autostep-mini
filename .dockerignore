@@ -1,0 +1,16 @@
+node_modules
+**/node_modules
+**/.next
+**/dist
+**/.venv
+**/.cache
+**/.pytest_cache
+**/.turbo
+apps/web/.tmp-e2e
+apps/web/test-results
+apps/web/playwright-report
+data/*.db
+data/*.db-*
+.env
+.git
+.gitignore

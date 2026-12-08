@@ -1,0 +1,12 @@
+{
+  "name": "@autostep-mini/ml",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs --no-reload",
+    "test": "node scripts/run-py.mjs -m pytest -q",
+    "cluster:activity": "node scripts/run-py.mjs scripts/run_activity_clustering.py"
+  }
+}

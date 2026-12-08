@@ -1,0 +1,10 @@
+Analyze this cluster of recurring work activities and return STRICT JSON matching the required schema.
+
+Cluster Statistics (computed from raw activity logs):
+- Task count: {{count}}
+- Average duration per task: {{avg_minutes}} minutes
+- Tools involved: {{tools_involved}}
+- Unique people performing this task: {{people_count}}
+
+Representative Activities (up to 8 examples):
+{{representative_activities}}

@@ -1,0 +1,21 @@
+# Autostep Mini — Cursor Rules (.cursorrules)
+
+You are working in the `autostep-mini` pnpm monorepo. Follow `CLAUDE.md` and every rule below strictly.
+
+## Monorepo Structure
+- `/apps/web` (`@autostep-mini/web`): Next.js 14 (App Router, TypeScript, Tailwind CSS)
+- `/apps/api` (`@autostep-mini/api`): Fastify + TypeScript (`tsx`, `zod`, `pino`)
+- `/apps/mcp` (`@autostep-mini/mcp`): MCP server using `@modelcontextprotocol/sdk` (stdio transport; never write logs to `stdout`)
+- `/services/ml` (`@autostep-mini/ml`): Python 3.11 FastAPI service (`requirements.txt`, Pydantic v2)
+- `/data`: Sample JSON/CSV assets (tracked) and SQLite database files (gitignored)
+
+## Mandatory Coding Rules
+1. **Strict TypeScript**: Always extend `tsconfig.base.json`. Keep `strict`, `noUncheckedIndexedAccess`, and `exactOptionalPropertyTypes` satisfied. Use `import type` for type imports.
+2. **No `any`**: Never use `any` or `as any`. Use `unknown` and narrow with `zod` schemas or type guards.
+3. **Zod at Boundaries**: Validate every external boundary (`process.env`, Fastify request inputs, external HTTP responses, webhook payloads, MCP tool inputs) with `zod` `.safeParse()`. Infer types with `z.infer<typeof Schema>`.
+4. **Small Functions**: Write small, single-purpose functions (< 30 lines) using guard clauses and pure helpers.
+5. **Typed Results Over Exceptions**: Represent fallible operations with discriminated unions:
+   `type Result<T, E> = { readonly ok: true; readonly value: T } | { readonly ok: false; readonly error: E }`.
+   Never use exceptions for expected control flow; wrap throwing third-party APIs at the boundary and return `Result`.
+6. **Logging & Secrets**: Use Fastify's `pino` logger in `apps/api`. Write diagnostic output to `stderr` only in `apps/mcp`. Read secrets from validated environment config (`ANTHROPIC_API_KEY`, `ANTHROPIC_MODEL`, `ML_SERVICE_URL`, `API_PORT`, `WEBHOOK_SECRET`).
+7. **Python (`services/ml`)**: Python 3.11+, full type annotations, Pydantic v2 `BaseModel` schemas on all endpoints, small functions.

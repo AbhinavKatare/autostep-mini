@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "act_0001",
+    "pattern": null
+  },
+  {
+    "id": "act_0002",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0003",
+    "pattern": null
+  },
+  {
+    "id": "act_0004",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0005",
+    "pattern": null
+  },
+  {
+    "id": "act_0006",
+    "pattern": null
+  },
+  {
+    "id": "act_0007",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0008",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0009",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0010",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0011",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0012",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0013",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0014",
+    "pattern": null
+  },
+  {
+    "id": "act_0015",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0016",
+    "pattern": null
+  },
+  {
+    "id": "act_0017",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0018",
+    "pattern": null
+  },
+  {
+    "id": "act_0019",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0020",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0021",
+    "pattern": null
+  },
+  {
+    "id": "act_0022",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0023",
+    "pattern": null
+  },
+  {
+    "id": "act_0024",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0025",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0026",
+    "pattern": null
+  },
+  {
+    "id": "act_0027",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0028",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0029",
+    "pattern": null
+  },
+  {
+    "id": "act_0030",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0031",
+    "pattern": null
+  },
+  {
+    "id": "act_0032",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0033",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0034",
+    "pattern": null
+  },
+  {
+    "id": "act_0035",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0036",
+    "pattern": null
+  },
+  {
+    "id": "act_0037",
+    "pattern": null
+  },
+  {
+    "id": "act_0038",
+    "pattern": null
+  },
+  {
+    "id": "act_0039",
+    "pattern": null
+  },
+  {
+    "id": "act_0040",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0041",
+    "pattern": null
+  },
+  {
+    "id": "act_0042",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0043",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0044",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0045",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0046",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0047",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0048",
+    "pattern": null
+  },
+  {
+    "id": "act_0049",
+    "pattern": null
+  },
+  {
+    "id": "act_0050",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0051",
+    "pattern": null
+  },
+  {
+    "id": "act_0052",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0053",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0054",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0055",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0056",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0057",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0058",
+    "pattern": null
+  },
+  {
+    "id": "act_0059",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0060",
+    "pattern": null
+  },
+  {
+    "id": "act_0061",
+    "pattern": null
+  },
+  {
+    "id": "act_0062",
+    "pattern": null
+  },
+  {
+    "id": "act_0063",
+    "pattern": null
+  },
+  {
+    "id": "act_0064",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0065",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0066",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0067",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0068",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0069",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0070",
+    "pattern": null
+  },
+  {
+    "id": "act_0071",
+    "pattern": null
+  },
+  {
+    "id": "act_0072",
+    "pattern": null
+  },
+  {
+    "id": "act_0073",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0074",
+    "pattern": null
+  },
+  {
+    "id": "act_0075",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0076",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0077",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0078",
+    "pattern": null
+  },
+  {
+    "id": "act_0079",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0080",
+    "pattern": null
+  },
+  {
+    "id": "act_0081",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0082",
+    "pattern": null
+  },
+  {
+    "id": "act_0083",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0084",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0085",
+    "pattern": null
+  },
+  {
+    "id": "act_0086",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0087",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0088",
+    "pattern": null
+  },
+  {
+    "id": "act_0089",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0090",
+    "pattern": null
+  },
+  {
+    "id": "act_0091",
+    "pattern": null
+  },
+  {
+    "id": "act_0092",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0093",
+    "pattern": null
+  },
+  {
+    "id": "act_0094",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0095",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0096",
+    "pattern": null
+  },
+  {
+    "id": "act_0097",
+    "pattern": null
+  },
+  {
+    "id": "act_0098",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0099",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0100",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0101",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0102",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0103",
+    "pattern": null
+  },
+  {
+    "id": "act_0104",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0105",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0106",
+    "pattern": null
+  },
+  {
+    "id": "act_0107",
+    "pattern": null
+  },
+  {
+    "id": "act_0108",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0109",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0110",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0111",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0112",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0113",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0114",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0115",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0116",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0117",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0118",
+    "pattern": null
+  },
+  {
+    "id": "act_0119",
+    "pattern": null
+  },
+  {
+    "id": "act_0120",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0121",
+    "pattern": null
+  },
+  {
+    "id": "act_0122",
+    "pattern": null
+  },
+  {
+    "id": "act_0123",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0124",
+    "pattern": null
+  },
+  {
+    "id": "act_0125",
+    "pattern": null
+  },
+  {
+    "id": "act_0126",
+    "pattern": null
+  },
+  {
+    "id": "act_0127",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0128",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0129",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0130",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0131",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0132",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0133",
+    "pattern": null
+  },
+  {
+    "id": "act_0134",
+    "pattern": null
+  },
+  {
+    "id": "act_0135",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0136",
+    "pattern": null
+  },
+  {
+    "id": "act_0137",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0138",
+    "pattern": null
+  },
+  {
+    "id": "act_0139",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0140",
+    "pattern": null
+  },
+  {
+    "id": "act_0141",
+    "pattern": null
+  },
+  {
+    "id": "act_0142",
+    "pattern": null
+  },
+  {
+    "id": "act_0143",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0144",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0145",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0146",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0147",
+    "pattern": null
+  },
+  {
+    "id": "act_0148",
+    "pattern": null
+  },
+  {
+    "id": "act_0149",
+    "pattern": null
+  },
+  {
+    "id": "act_0150",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0151",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0152",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0153",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0154",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0155",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0156",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0157",
+    "pattern": null
+  },
+  {
+    "id": "act_0158",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0159",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0160",
+    "pattern": null
+  },
+  {
+    "id": "act_0161",
+    "pattern": null
+  },
+  {
+    "id": "act_0162",
+    "pattern": null
+  },
+  {
+    "id": "act_0163",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0164",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0165",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0166",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0167",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0168",
+    "pattern": null
+  },
+  {
+    "id": "act_0169",
+    "pattern": null
+  },
+  {
+    "id": "act_0170",
+    "pattern": null
+  },
+  {
+    "id": "act_0171",
+    "pattern": null
+  },
+  {
+    "id": "act_0172",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0173",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0174",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0175",
+    "pattern": null
+  },
+  {
+    "id": "act_0176",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0177",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0178",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0179",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0180",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0181",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0182",
+    "pattern": null
+  },
+  {
+    "id": "act_0183",
+    "pattern": null
+  },
+  {
+    "id": "act_0184",
+    "pattern": null
+  },
+  {
+    "id": "act_0185",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0186",
+    "pattern": null
+  },
+  {
+    "id": "act_0187",
+    "pattern": null
+  },
+  {
+    "id": "act_0188",
+    "pattern": null
+  },
+  {
+    "id": "act_0189",
+    "pattern": null
+  },
+  {
+    "id": "act_0190",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0191",
+    "pattern": null
+  },
+  {
+    "id": "act_0192",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0193",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0194",
+    "pattern": null
+  },
+  {
+    "id": "act_0195",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0196",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0197",
+    "pattern": null
+  },
+  {
+    "id": "act_0198",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0199",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0200",
+    "pattern": null
+  },
+  {
+    "id": "act_0201",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0202",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0203",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0204",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0205",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0206",
+    "pattern": null
+  },
+  {
+    "id": "act_0207",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0208",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0209",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0210",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0211",
+    "pattern": null
+  },
+  {
+    "id": "act_0212",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0213",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0214",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0215",
+    "pattern": null
+  },
+  {
+    "id": "act_0216",
+    "pattern": null
+  },
+  {
+    "id": "act_0217",
+    "pattern": null
+  },
+  {
+    "id": "act_0218",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0219",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0220",
+    "pattern": null
+  },
+  {
+    "id": "act_0221",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0222",
+    "pattern": null
+  },
+  {
+    "id": "act_0223",
+    "pattern": null
+  },
+  {
+    "id": "act_0224",
+    "pattern": null
+  },
+  {
+    "id": "act_0225",
+    "pattern": null
+  },
+  {
+    "id": "act_0226",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0227",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0228",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0229",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0230",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0231",
+    "pattern": null
+  },
+  {
+    "id": "act_0232",
+    "pattern": null
+  },
+  {
+    "id": "act_0233",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0234",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0235",
+    "pattern": null
+  },
+  {
+    "id": "act_0236",
+    "pattern": null
+  },
+  {
+    "id": "act_0237",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0238",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0239",
+    "pattern": null
+  },
+  {
+    "id": "act_0240",
+    "pattern": null
+  },
+  {
+    "id": "act_0241",
+    "pattern": null
+  },
+  {
+    "id": "act_0242",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0243",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0244",
+    "pattern": null
+  },
+  {
+    "id": "act_0245",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0246",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0247",
+    "pattern": null
+  },
+  {
+    "id": "act_0248",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0249",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0250",
+    "pattern": null
+  },
+  {
+    "id": "act_0251",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0252",
+    "pattern": null
+  },
+  {
+    "id": "act_0253",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0254",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0255",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0256",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0257",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0258",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0259",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0260",
+    "pattern": null
+  },
+  {
+    "id": "act_0261",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0262",
+    "pattern": null
+  },
+  {
+    "id": "act_0263",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0264",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0265",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0266",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0267",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0268",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0269",
+    "pattern": null
+  },
+  {
+    "id": "act_0270",
+    "pattern": null
+  },
+  {
+    "id": "act_0271",
+    "pattern": null
+  },
+  {
+    "id": "act_0272",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0273",
+    "pattern": null
+  },
+  {
+    "id": "act_0274",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0275",
+    "pattern": null
+  },
+  {
+    "id": "act_0276",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0277",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0278",
+    "pattern": null
+  },
+  {
+    "id": "act_0279",
+    "pattern": null
+  },
+  {
+    "id": "act_0280",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0281",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0282",
+    "pattern": null
+  },
+  {
+    "id": "act_0283",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0284",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0285",
+    "pattern": null
+  },
+  {
+    "id": "act_0286",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0287",
+    "pattern": null
+  },
+  {
+    "id": "act_0288",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0289",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0290",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0291",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0292",
+    "pattern": null
+  },
+  {
+    "id": "act_0293",
+    "pattern": null
+  },
+  {
+    "id": "act_0294",
+    "pattern": null
+  },
+  {
+    "id": "act_0295",
+    "pattern": null
+  },
+  {
+    "id": "act_0296",
+    "pattern": null
+  },
+  {
+    "id": "act_0297",
+    "pattern": null
+  },
+  {
+    "id": "act_0298",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0299",
+    "pattern": null
+  },
+  {
+    "id": "act_0300",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0301",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0302",
+    "pattern": null
+  },
+  {
+    "id": "act_0303",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0304",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0305",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0306",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0307",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0308",
+    "pattern": null
+  },
+  {
+    "id": "act_0309",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0310",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0311",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0312",
+    "pattern": null
+  },
+  {
+    "id": "act_0313",
+    "pattern": null
+  },
+  {
+    "id": "act_0314",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0315",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0316",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0317",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0318",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0319",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0320",
+    "pattern": null
+  },
+  {
+    "id": "act_0321",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0322",
+    "pattern": null
+  },
+  {
+    "id": "act_0323",
+    "pattern": null
+  },
+  {
+    "id": "act_0324",
+    "pattern": null
+  },
+  {
+    "id": "act_0325",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0326",
+    "pattern": null
+  },
+  {
+    "id": "act_0327",
+    "pattern": null
+  },
+  {
+    "id": "act_0328",
+    "pattern": null
+  },
+  {
+    "id": "act_0329",
+    "pattern": null
+  },
+  {
+    "id": "act_0330",
+    "pattern": null
+  },
+  {
+    "id": "act_0331",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0332",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0333",
+    "pattern": null
+  },
+  {
+    "id": "act_0334",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0335",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0336",
+    "pattern": null
+  },
+  {
+    "id": "act_0337",
+    "pattern": null
+  },
+  {
+    "id": "act_0338",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0339",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0340",
+    "pattern": null
+  },
+  {
+    "id": "act_0341",
+    "pattern": null
+  },
+  {
+    "id": "act_0342",
+    "pattern": null
+  },
+  {
+    "id": "act_0343",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0344",
+    "pattern": null
+  },
+  {
+    "id": "act_0345",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0346",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0347",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0348",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0349",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0350",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0351",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0352",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0353",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0354",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0355",
+    "pattern": null
+  },
+  {
+    "id": "act_0356",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0357",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0358",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0359",
+    "pattern": null
+  },
+  {
+    "id": "act_0360",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0361",
+    "pattern": null
+  },
+  {
+    "id": "act_0362",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0363",
+    "pattern": null
+  },
+  {
+    "id": "act_0364",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0365",
+    "pattern": null
+  },
+  {
+    "id": "act_0366",
+    "pattern": null
+  },
+  {
+    "id": "act_0367",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0368",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0369",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0370",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0371",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0372",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0373",
+    "pattern": null
+  },
+  {
+    "id": "act_0374",
+    "pattern": null
+  },
+  {
+    "id": "act_0375",
+    "pattern": null
+  },
+  {
+    "id": "act_0376",
+    "pattern": null
+  },
+  {
+    "id": "act_0377",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0378",
+    "pattern": null
+  },
+  {
+    "id": "act_0379",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0380",
+    "pattern": null
+  },
+  {
+    "id": "act_0381",
+    "pattern": null
+  },
+  {
+    "id": "act_0382",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0383",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0384",
+    "pattern": null
+  },
+  {
+    "id": "act_0385",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0386",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0387",
+    "pattern": null
+  },
+  {
+    "id": "act_0388",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0389",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0390",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0391",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0392",
+    "pattern": null
+  },
+  {
+    "id": "act_0393",
+    "pattern": null
+  },
+  {
+    "id": "act_0394",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0395",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0396",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0397",
+    "pattern": null
+  },
+  {
+    "id": "act_0398",
+    "pattern": null
+  },
+  {
+    "id": "act_0399",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0400",
+    "pattern": null
+  },
+  {
+    "id": "act_0401",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0402",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0403",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0404",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0405",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0406",
+    "pattern": null
+  },
+  {
+    "id": "act_0407",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0408",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0409",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0410",
+    "pattern": null
+  },
+  {
+    "id": "act_0411",
+    "pattern": null
+  },
+  {
+    "id": "act_0412",
+    "pattern": null
+  },
+  {
+    "id": "act_0413",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0414",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0415",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0416",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0417",
+    "pattern": null
+  },
+  {
+    "id": "act_0418",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0419",
+    "pattern": null
+  },
+  {
+    "id": "act_0420",
+    "pattern": null
+  },
+  {
+    "id": "act_0421",
+    "pattern": null
+  },
+  {
+    "id": "act_0422",
+    "pattern": null
+  },
+  {
+    "id": "act_0423",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0424",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0425",
+    "pattern": null
+  },
+  {
+    "id": "act_0426",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0427",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0428",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0429",
+    "pattern": null
+  },
+  {
+    "id": "act_0430",
+    "pattern": null
+  },
+  {
+    "id": "act_0431",
+    "pattern": null
+  },
+  {
+    "id": "act_0432",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0433",
+    "pattern": null
+  },
+  {
+    "id": "act_0434",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0435",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0436",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0437",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0438",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0439",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0440",
+    "pattern": null
+  },
+  {
+    "id": "act_0441",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0442",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0443",
+    "pattern": null
+  },
+  {
+    "id": "act_0444",
+    "pattern": null
+  },
+  {
+    "id": "act_0445",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0446",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0447",
+    "pattern": null
+  },
+  {
+    "id": "act_0448",
+    "pattern": null
+  },
+  {
+    "id": "act_0449",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0450",
+    "pattern": null
+  },
+  {
+    "id": "act_0451",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0452",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0453",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0454",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0455",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0456",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0457",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0458",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0459",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0460",
+    "pattern": null
+  },
+  {
+    "id": "act_0461",
+    "pattern": null
+  },
+  {
+    "id": "act_0462",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0463",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0464",
+    "pattern": null
+  },
+  {
+    "id": "act_0465",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0466",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0467",
+    "pattern": null
+  },
+  {
+    "id": "act_0468",
+    "pattern": null
+  },
+  {
+    "id": "act_0469",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0470",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0471",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0472",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0473",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0474",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0475",
+    "pattern": null
+  },
+  {
+    "id": "act_0476",
+    "pattern": null
+  },
+  {
+    "id": "act_0477",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0478",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0479",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0480",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0481",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0482",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0483",
+    "pattern": null
+  },
+  {
+    "id": "act_0484",
+    "pattern": null
+  },
+  {
+    "id": "act_0485",
+    "pattern": null
+  },
+  {
+    "id": "act_0486",
+    "pattern": null
+  },
+  {
+    "id": "act_0487",
+    "pattern": null
+  },
+  {
+    "id": "act_0488",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0489",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0490",
+    "pattern": null
+  },
+  {
+    "id": "act_0491",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0492",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0493",
+    "pattern": null
+  },
+  {
+    "id": "act_0494",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0495",
+    "pattern": null
+  },
+  {
+    "id": "act_0496",
+    "pattern": null
+  },
+  {
+    "id": "act_0497",
+    "pattern": null
+  },
+  {
+    "id": "act_0498",
+    "pattern": null
+  },
+  {
+    "id": "act_0499",
+    "pattern": null
+  },
+  {
+    "id": "act_0500",
+    "pattern": null
+  },
+  {
+    "id": "act_0501",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0502",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0503",
+    "pattern": null
+  },
+  {
+    "id": "act_0504",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0505",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0506",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0507",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0508",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0509",
+    "pattern": null
+  },
+  {
+    "id": "act_0510",
+    "pattern": null
+  },
+  {
+    "id": "act_0511",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0512",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0513",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0514",
+    "pattern": null
+  },
+  {
+    "id": "act_0515",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0516",
+    "pattern": null
+  },
+  {
+    "id": "act_0517",
+    "pattern": null
+  },
+  {
+    "id": "act_0518",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0519",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0520",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0521",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0522",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0523",
+    "pattern": null
+  },
+  {
+    "id": "act_0524",
+    "pattern": null
+  },
+  {
+    "id": "act_0525",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0526",
+    "pattern": null
+  },
+  {
+    "id": "act_0527",
+    "pattern": null
+  },
+  {
+    "id": "act_0528",
+    "pattern": null
+  },
+  {
+    "id": "act_0529",
+    "pattern": null
+  },
+  {
+    "id": "act_0530",
+    "pattern": null
+  },
+  {
+    "id": "act_0531",
+    "pattern": null
+  },
+  {
+    "id": "act_0532",
+    "pattern": null
+  },
+  {
+    "id": "act_0533",
+    "pattern": null
+  },
+  {
+    "id": "act_0534",
+    "pattern": null
+  },
+  {
+    "id": "act_0535",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0536",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0537",
+    "pattern": null
+  },
+  {
+    "id": "act_0538",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0539",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0540",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0541",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0542",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0543",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0544",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0545",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0546",
+    "pattern": null
+  },
+  {
+    "id": "act_0547",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0548",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0549",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0550",
+    "pattern": null
+  },
+  {
+    "id": "act_0551",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0552",
+    "pattern": null
+  },
+  {
+    "id": "act_0553",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0554",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0555",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0556",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0557",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0558",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0559",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0560",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0561",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0562",
+    "pattern": null
+  },
+  {
+    "id": "act_0563",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0564",
+    "pattern": null
+  },
+  {
+    "id": "act_0565",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0566",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0567",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0568",
+    "pattern": null
+  },
+  {
+    "id": "act_0569",
+    "pattern": null
+  },
+  {
+    "id": "act_0570",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0571",
+    "pattern": null
+  },
+  {
+    "id": "act_0572",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0573",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0574",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0575",
+    "pattern": null
+  },
+  {
+    "id": "act_0576",
+    "pattern": "leads_form_to_crm"
+  },
+  {
+    "id": "act_0577",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0578",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0579",
+    "pattern": null
+  },
+  {
+    "id": "act_0580",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0581",
+    "pattern": null
+  },
+  {
+    "id": "act_0582",
+    "pattern": null
+  },
+  {
+    "id": "act_0583",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0584",
+    "pattern": "invoice_pdf_entry"
+  },
+  {
+    "id": "act_0585",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0586",
+    "pattern": null
+  },
+  {
+    "id": "act_0587",
+    "pattern": null
+  },
+  {
+    "id": "act_0588",
+    "pattern": "status_sheet_from_jira"
+  },
+  {
+    "id": "act_0589",
+    "pattern": null
+  },
+  {
+    "id": "act_0590",
+    "pattern": null
+  },
+  {
+    "id": "act_0591",
+    "pattern": null
+  },
+  {
+    "id": "act_0592",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0593",
+    "pattern": null
+  },
+  {
+    "id": "act_0594",
+    "pattern": null
+  },
+  {
+    "id": "act_0595",
+    "pattern": "chasing_approvals_slack"
+  },
+  {
+    "id": "act_0596",
+    "pattern": "weekly_sales_report"
+  },
+  {
+    "id": "act_0597",
+    "pattern": null
+  },
+  {
+    "id": "act_0598",
+    "pattern": null
+  },
+  {
+    "id": "act_0599",
+    "pattern": "onboarding_checklist_emails"
+  },
+  {
+    "id": "act_0600",
+    "pattern": null
+  }
+]

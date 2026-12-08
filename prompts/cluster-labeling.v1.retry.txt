@@ -1,0 +1,7 @@
+Your previous response was not valid JSON matching the required schema.
+Validation error: {{validation_error}}
+
+Previous response:
+{{previous_output}}
+
+Return ONLY a valid JSON object with exact keys: "label", "summary", "ease_score" (integer 1-5), "ease_rationale", "suggested_automation", and "risks" (array of strings). No markdown fences or extra text.

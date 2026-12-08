@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "autostep-mini": {
+      "command": "node",
+      "args": ["C:/ABS/PATH/TO/autostep-mini/apps/mcp/dist/index.js"],
+      "env": {
+        "API_BASE_URL": "http://127.0.0.1:4000",
+        "API_TIMEOUT_MS": "15000"
+      }
+    }
+  }
+}
